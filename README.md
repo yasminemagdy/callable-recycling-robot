@@ -1,4 +1,4 @@
-![SortReachAI: Bringing the Circular Economy Within Everyone's Reach](images/banner.png)
+![SortReachAI: Autonomous Recycling Within Everyone's Reach](images/banner.png)
 
 # SortReachAI
 
