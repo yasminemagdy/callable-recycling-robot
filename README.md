@@ -1,6 +1,6 @@
-![The Callable Sorting Garbage Bin: A Robot That Brings Recycling to You](images/banner.png)
+![SortReachAI: Bringing the Circular Economy Within Everyone's Reach](images/banner.png)
 
-# The Callable Sorting Garbage Bin
+# SortReachAI
 
 **A working robot that comes to you and turns the right recycling compartment towards you.**
 
@@ -92,4 +92,4 @@ All inputs are planning assumptions. We do not estimate CO₂ savings until we h
 
 **Hala Samer Chikh Aljabal · Yasmin Magdy Loksha · Shahd R. W. Ghazal · Hamad Abdulla Alnuaimi**
 
-The robot was developed as a Computer Engineering capstone at Abu Dhabi University with Abdulla Manea Al Ahbabi, supervised by Prof. Mohammed Ghazal. It won **3rd place at the 13th Undergraduate Research & Innovation Competition (URIC 2026)**.
+The robot was developed as the Computer Engineering capstone “The Callable Sorting Garbage Bin” at Abu Dhabi University with Abdulla Manea Al Ahbabi, supervised by Prof. Mohammed Ghazal. It won **3rd place at the 13th Undergraduate Research & Innovation Competition (URIC 2026)**.
