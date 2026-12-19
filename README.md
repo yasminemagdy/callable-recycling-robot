@@ -25,12 +25,12 @@ We tested the complete cycle in two real rooms: a home Majlis and a university M
 | Test | Result |
 |---|---|
 | Seats reached | **10 of 11** (one home seat was blocked by furniture) |
-| Docking at its station | **5 of 5** trials, with a final error of up to 18 mm |
+| Returning to its HOME position | **5 of 5** trials, within the ±20–30 mm tolerances |
 | Turning the correct compartment to the user | Worked for all three compartments |
-| AI classification | **98.14%** on 1,612 test images* |
+| AI classification | **98.14%** on 1,612 test images; **98.32%** for paper and recyclables* |
 | Moving to a new room | Set up in a few hours, with no change to the core functions |
 
-<sub>* Best case. The training photos were balanced with altered copies before they were divided into training and test sets, so some test images may resemble training images. We plan to verify this result on new photos.</sub>
+<sub>* Best case. The training photos were balanced with altered copies before they were divided into training and test sets, so some test images may resemble training images. We still need to verify these results on new, independent photos.</sub>
 
 ![The robot at its station in the university Majlis](images/university-majlis.jpg)
 
@@ -43,7 +43,7 @@ We tested the complete cycle in two real rooms: a home Majlis and a university M
 | Kobuki mobile base | Moves the robot and turns the bin |
 | RPLiDAR A1 | Maps the room, finds the robot's position and detects obstacles |
 | Upper camera | Sees the item so the AI can classify it |
-| Lower camera | Finds the AprilTag marker used for docking |
+| Lower camera | Finds the AprilTag marker at the HOME position |
 | Raspberry Pi 4 | Runs the AI model on the robot |
 | Three ultrasonic sensors | Measure how full each compartment is |
 | Laptop | Plans the route and hosts the calling page over Wi-Fi |
@@ -54,23 +54,32 @@ The compartments are fixed 120° apart and the whole robot turns to present the 
 
 ## Expected impact
 
-We estimate that one robot in a university lounge could correctly separate about **88 kg more recyclables a year** and avoid about **258 kg of CO₂e**.
+We estimate that one robot in a university lounge could correctly separate about **115.2 kg of paper and recyclables a year**.
 
-**This is an estimate, not a measurement.** A four-week pilot would let us measure it.
+**This is a projection, not a measurement.** It is also not the extra amount gained compared with ordinary bins. A four-week pilot would show the real benefit.
 
 <details>
 <summary>How we calculated it</summary>
 
-1. Waste handled: 60 items a day × 20 g × 200 days = 240 kg a year
-2. Paper and recyclables: 60% of 240 kg = 144 kg
-3. Sorted correctly with the robot: 80% of 144 kg = about 115 kg
-4. Sorted correctly with open bins: 19% of 144 kg = about 27 kg
-5. Difference: about 88 kg a year
-6. Emissions: 88 kg × 2.94 kg CO₂e per kg = about 258 kg CO₂e
+60 items a day × 20 g × 200 days × 60% paper and recyclables × 80% correctly separated = 115.2 kg a year
 
-The 19% comes from a [2026 university waste study](https://www.mdpi.com/2071-1050/18/22/11582). The emissions factor is based on US EPA data (WARM, version 16) for recycling compared with landfill, using an assumed mix of materials. The other inputs are our assumptions. The robot's own electricity use is not deducted.
+| | Low | Base | High |
+|---|---:|---:|---:|
+| Items per day | 30 | 60 | 120 |
+| Average item weight | 15 g | 20 g | 25 g |
+| Share that is paper or recyclable | 50% | 60% | 70% |
+| Assumed correct separation | 60% | 80% | 90% |
+| **Correctly separated per year** | **27 kg** | **115.2 kg** | **378 kg** |
+
+All inputs are planning assumptions. We do not estimate CO₂ savings until we have measured local waste and the robot's energy use.
 
 </details>
+
+### UN Sustainable Development Goals
+
+- **SDG 12, Responsible Consumption and Production** (main goal): separating waste at the source
+- **SDG 11, Sustainable Cities and Communities:** accessible waste collection in shared indoor spaces
+- **SDG 9, Industry, Innovation and Infrastructure:** robotics and on-board AI for sustainable services
 
 ## What comes next
 
