@@ -6,7 +6,15 @@
 
 Recycling often fails at the moment someone chooses the wrong bin. Our robot helps at that moment. It is designed for shared seated spaces such as a Majlis, a university lounge or a waiting room, and for people who cannot easily walk to a bin.
 
-[How it works](#how-it-works) · [Results](#results) · [Design](#design) · [Sustainability](#sustainability) · [Team](#team)
+[The need](#the-need) · [How it works](#how-it-works) · [Results](#results) · [Design](#design) · [Sustainability](#sustainability) · [Team](#team)
+
+## The need
+
+We surveyed 31 university students, mostly aged 18–24. **35% (11)** reported difficulty accessing bins because of distance, crowding or mobility-related barriers, and only **6% (2)** said they always sort waste correctly.
+
+![Survey of 31 students: 35% reported difficulty accessing bins, 6% always sort waste correctly, 61% view bin contamination as common, 68% agree automated sorting reduces pollution](images/survey.png)
+
+<sub>Self-reported answers from a small group. Agreement combines ratings 4 and 5.</sub>
 
 ## How it works
 
