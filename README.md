@@ -92,4 +92,4 @@ All inputs are planning assumptions. We do not estimate CO₂ savings until we h
 
 **Hala Samer Chikh Aljabal · Yasmin Magdy Loksha · Shahd R. W. Ghazal · Hamad Abdulla Alnuaimi · Abdulla Manea Al Ahbabi**
 
-The robot was developed as the Computer Engineering capstone “The Callable Sorting Garbage Bin” at Abu Dhabi University, supervised by Prof. Mohammed Ghazal. It won **3rd place at the 13th Undergraduate Research & Innovation Competition (URIC 2026)**.
+The robot was developed as the Computer Engineering capstone “The Callable Sorting Garbage Bin” at Abu Dhabi University, supervised by Prof. Mohammed Ghazal.
