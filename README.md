@@ -6,7 +6,7 @@
 
 Recycling often fails at the moment someone chooses the wrong bin. Our robot helps at that moment. It is designed for shared seated spaces such as a Majlis, a university lounge or a waiting room, and for people who cannot easily walk to a bin.
 
-[How it works](#how-it-works) · [Results](#results) · [Design](#design) · [Expected impact](#expected-impact) · [Team](#team)
+[How it works](#how-it-works) · [Results](#results) · [Design](#design) · [Sustainability](#sustainability) · [Team](#team)
 
 ## How it works
 
@@ -50,30 +50,13 @@ We tested the complete cycle in two real rooms: a home Majlis and a university M
 
 The compartments are fixed 120° apart and the whole robot turns to present the right one, so the bin needs no extra motor.
 
-**Estimated hardware cost:** about AED 6,950, excluding the laptop. This combines our purchases with online prices for the parts we did not buy.
+**What we spent on parts:** AED 2,215.51. This excludes the Kobuki base, LiDAR, cameras and laptop, which we did not buy, so it is not the full cost of building another robot.
 
-## Expected impact
+## Sustainability
 
-We estimate that one robot in a university lounge could correctly separate about **115.2 kg of paper and recyclables a year**.
+The robot acts before waste is mixed. It identifies the item and presents the right compartment, which helps keep paper and other recyclables clean enough to recycle.
 
-**This is a projection, not a measurement.** It is also not the extra amount gained compared with ordinary bins. A four-week pilot would show the real benefit.
-
-<details>
-<summary>How we calculated it</summary>
-
-60 items a day × 20 g × 200 days × 60% paper and recyclables × 80% correctly separated = 115.2 kg a year
-
-| | Low | Base | High |
-|---|---:|---:|---:|
-| Items per day | 30 | 60 | 120 |
-| Average item weight | 15 g | 20 g | 25 g |
-| Share that is paper or recyclable | 50% | 60% | 70% |
-| Assumed correct separation | 60% | 80% | 90% |
-| **Correctly separated per year** | **27 kg** | **115.2 kg** | **378 kg** |
-
-All inputs are planning assumptions. We do not estimate CO₂ savings until we have measured local waste and the robot's energy use.
-
-</details>
+We have not measured the environmental impact yet, so we do not claim an amount of waste recovered or CO₂ saved. A four-week pilot would compare the robot with ordinary bins and weigh the sorted waste.
 
 ### UN Sustainable Development Goals
 
